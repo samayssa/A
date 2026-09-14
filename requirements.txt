@@ -1,3 +1,2 @@
 # Telegram bot runtime dependencies
 Pyrogram>=2.0.106,<3
-TgCrypto>=1.2,<2
